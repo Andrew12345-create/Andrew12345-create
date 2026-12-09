@@ -9,8 +9,8 @@
   </a>
 
   <p>
-    <a href="https://www.linkedin.com/in/andrew-mwangi-981301233/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://www.instagram.com/a_mwangi/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+    <a href="https://www.linkedin.com/in/andrew-mwangi-981301233"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://www.instagram.com/andrew.munamwangi/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
     <a href="mailto:andrewmunamwangi@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://github.com/Andrew12345-create"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   </p>
@@ -67,8 +67,8 @@ I believe the best way to learn is to build: experiment with an idea, understand
 I'm always happy to connect with people who enjoy technology, learning, and building useful things.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/andrew-mwangi-981301233/">LinkedIn</a> •
-  <a href="https://www.instagram.com/a_mwangi/">Instagram</a> •
+  <a href="https://www.linkedin.com/in/andrew-mwangi-981301233">LinkedIn</a> •
+  <a href="https://www.instagram.com/andrew.munamwangi/">Instagram</a> •
   <a href="mailto:andrewmunamwangi@gmail.com">Email</a>
 </p>
 
